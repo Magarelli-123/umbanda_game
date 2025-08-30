@@ -1,0 +1,17 @@
+{
+  "slug": "oxossi",
+  "nome": {"pt-BR": "Oxóssi", "en-US": "Oxóssi"},
+  "categoria": "ORIXA",
+  "linhas": ["Floresta", "Caça"],
+  "atributos": {"elementos": ["Mata"], "cores": ["Verde"], "simbolos_genericos": ["arco-e-flecha"]},
+  "descricao_curta": "Associações à fartura, conhecimento e mata.",
+  "descricao_longa": "Resumo respeitoso e neutro, com ênfase em aspectos simbólicos amplamente publicados.",
+  "consenso": "Associação com a mata, a caça e a fartura, segundo literatura acadêmica.",
+  "variacoes": [{"regiao": "RJ", "nota": "Variações locais podem ocorrer por casa/linha."}],
+  "aliases": ["Odé", "Oxossi"],
+  "fontes": [
+    {"autor": "Prandi, Reginaldo", "titulo": "Mitologia dos Orixás", "ano": 2001, "acesso": "2025-08-30"}
+  ],
+  "sensivel": false
+}
+

@@ -1,0 +1,30 @@
+{
+  "version": "0.2.0",
+  "compounds": [
+    {
+      "name": "Laravel + Vite",
+      "configurations": ["Laravel (PHP Built-in)", "Vite (Frontend)"]
+    }
+  ],
+  "configurations": [
+    {
+      "name": "Laravel (PHP Built-in)",
+      "type": "php",
+      "request": "launch",
+      "program": "${workspaceFolder}/umbanda-cardgame-laravel/backend/artisan",
+      "args": ["serve", "--host=127.0.0.1", "--port=8000"],
+      "runtimeArgs": ["-dxdebug.mode=debug"],
+      "cwd": "${workspaceFolder}/umbanda-cardgame-laravel/backend"
+    },
+    {
+      "name": "Vite (Frontend)",
+      "type": "pwa-node",
+      "request": "launch",
+      "cwd": "${workspaceFolder}/umbanda-cardgame-laravel/frontend",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev"],
+      "console": "integratedTerminal"
+    }
+  ]
+}
+

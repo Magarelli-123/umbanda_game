@@ -1,0 +1,38 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Setup",
+      "type": "shell",
+      "command": "powershell",
+      "args": ["-ExecutionPolicy","Bypass","-File","./scripts/setup.ps1"],
+      "options": {"cwd": "${workspaceFolder}/umbanda-cardgame-laravel"},
+      "problemMatcher": []
+    },
+    {
+      "label": "Dev",
+      "type": "shell",
+      "command": "powershell",
+      "args": ["-ExecutionPolicy","Bypass","-File","./scripts/dev.ps1"],
+      "options": {"cwd": "${workspaceFolder}/umbanda-cardgame-laravel"},
+      "problemMatcher": []
+    },
+    {
+      "label": "Test (PHP)",
+      "type": "shell",
+      "command": "powershell",
+      "args": ["-ExecutionPolicy","Bypass","-File","./scripts/test-php.ps1"],
+      "options": {"cwd": "${workspaceFolder}/umbanda-cardgame-laravel"},
+      "problemMatcher": []
+    },
+    {
+      "label": "E2E",
+      "type": "shell",
+      "command": "powershell",
+      "args": ["-ExecutionPolicy","Bypass","-File","./scripts/e2e.ps1"],
+      "options": {"cwd": "${workspaceFolder}/umbanda-cardgame-laravel"},
+      "problemMatcher": []
+    }
+  ]
+}
+

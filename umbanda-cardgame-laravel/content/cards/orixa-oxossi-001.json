@@ -1,0 +1,20 @@
+{
+  "code": "orixa-oxossi-001",
+  "tipo": "ORIXA",
+  "nome": "Oxóssi",
+  "linha": ["Floresta", "Caça"],
+  "raridade": "RARA",
+  "custo_axe": 5,
+  "poder": 4,
+  "resistencia": 5,
+  "efeitos": [
+    {"nome": "Caça Farta", "descricao": "Compre 1 carta; se controlar Território Floresta, +1 Axé."}
+  ],
+  "texto_sabor": "Guardião das matas e da fartura.",
+  "etica_aviso": "Representação simbólica; não prescreve práticas.",
+  "refs_entity_slug": "oxossi",
+  "fontes": [
+    {"autor": "Prandi, Reginaldo", "titulo": "Mitologia dos Orixás", "ano": 2001, "acesso": "2025-08-30"}
+  ]
+}
+
